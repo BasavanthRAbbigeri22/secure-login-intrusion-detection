@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <h2>SECURITY LOGS</h2>
+
+    <table border="1" width="100%">
+        <tr>
+            <th>ID</th>
+            <th>User</th>
+            <th>Status</th>
+            <th>Time</th>
+        </tr>
+
+        {% for log in logs %}
+        <tr>
+            <td>{{log[0]}}</td>
+            <td>{{log[1]}}</td>
+            <td>{{log[2]}}</td>
+            <td>{{log[3]}}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <br>
+    <a href="/dashboard">Back</a>
+</div>
+{% endblock %}

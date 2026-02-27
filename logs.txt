@@ -1,0 +1,6 @@
+2026-02-27 18:40:07.028493 | IP: 127.0.0.1 | Blocked login attempt - eng23cy0097@dsu.edu.in
+2026-02-27 18:40:31.324861 | IP: 127.0.0.1 | Failed login - eng23am0074@dsu.edu.in
+2026-02-27 18:40:35.343631 | IP: 127.0.0.1 | Failed login - eng23am0074@dsu.edu.in
+2026-02-27 18:40:38.641208 | IP: 127.0.0.1 | Account locked due to brute force - eng23am0074@dsu.edu.in
+2026-02-27 18:40:43.236621 | IP: 127.0.0.1 | Blocked login attempt - eng23am0074@dsu.edu.in
+2026-02-27 18:46:09.919274 | IP: 127.0.0.1 | Failed login - Basavanth_R_Abbigeri

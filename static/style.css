@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    font-family: Consolas;
+    background: black;
+    color: #00ff9c;
+}
+
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.container {
+    margin: auto;
+    margin-top: 8%;
+    background: rgba(0,0,0,0.85);
+    border: 1px solid #00ff9c;
+    padding: 30px;
+    width: 360px;
+    box-shadow: 0 0 20px #00ff9c;
+    text-align: center;
+}
+
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: black;
+    border: 1px solid #00ff9c;
+    color: #00ff9c;
+}
+
+button:hover {
+    background: #00ff9c;
+    color: black;
+}
+
+a {
+    color: #00ff9c;
+}
+
+.message {
+    margin-top: 10px;
+}
+
+.error { color: red; }
+.success { color: #00ff9c; }
